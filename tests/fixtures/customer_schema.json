@@ -1,0 +1,12 @@
+{
+  "columns": [
+    {"name": "customer_id", "type": "int", "required": true, "min": 1},
+    {"name": "name", "type": "str", "required": true},
+    {"name": "email", "type": "email", "required": true},
+    {"name": "phone", "type": "str"},
+    {"name": "signup_date", "type": "date", "required": true},
+    {"name": "age", "type": "int", "min": 0, "max": 120},
+    {"name": "balance", "type": "float"},
+    {"name": "status", "type": "str", "allowed": ["active", "inactive", "pending"]}
+  ]
+}

@@ -1,0 +1,5 @@
+customer_id,name,email,phone,signup_date,age,balance,status
+1,Jane Doe,jane.doe@example.com,555-0101,2024-01-15,34,120.50,active
+2,John Smith,john.smith@example.com,555-0102,2024-02-15,41,0,active
+3,Alice Example,alice@example.com,555-0103,2024-03-01,29,15.25,inactive
+4,Bob Sample,bob.sample@example.com,,2024-03-20,,,pending

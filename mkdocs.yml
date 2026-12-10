@@ -1,0 +1,53 @@
+site_name: tidycsv
+site_description: Validate and clean tabular CSV data against a simple schema.
+# Replace <username> with your GitHub username.
+site_url: https://<username>.github.io/tidycsv/
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.sections
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+nav:
+  - Overview: index.md
+  - Quickstart: quickstart.md
+  - Schema reference: schema.md
+  - API reference: api.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: google
+            heading_level: 3
+            show_root_heading: true
+            show_source: false
+            separate_signature: true
+
+validation:
+  links:
+    anchors: warn

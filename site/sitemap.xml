@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://&lt;username&gt;.github.io/tidycsv/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://&lt;username&gt;.github.io/tidycsv/api/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://&lt;username&gt;.github.io/tidycsv/quickstart/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://&lt;username&gt;.github.io/tidycsv/schema/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+</urlset>
